@@ -13,4 +13,4 @@ import * as noobglmatrix from "noobgl-matrix";
 
 # Classes
 
- - [Matrix4](https://github.com/JordanDelcros/noobgl-matrix/wiki/Matrix4)
+ - [Matrix4](https://github.com/noobgl/noobgl-matrix/wiki/Matrix4)
